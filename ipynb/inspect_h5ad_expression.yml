@@ -1,0 +1,12 @@
+name: inspect_h5ad_expression
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - anndata
+  - h5py
+  - numpy
+  - pandas
+  - scipy
+  - jupyterlab
+  - ipykernel
